@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix Clone - Sign Up</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body class="auth-page">
+    <div class="auth-backdrop"></div>
+    <main class="auth-container">
+      <a href="index.html" class="auth-logo">NETFLIX</a>
+      <form id="signup-form" class="auth-form" novalidate>
+        <h1 class="auth-title">Sign Up</h1>
+        <div id="signup-error" class="auth-error" role="alert" hidden></div>
+        <label for="signup-email" class="auth-label">Email</label>
+        <input
+          type="email"
+          id="signup-email"
+          class="auth-input"
+          placeholder="Enter your email"
+          required
+          autocomplete="email"
+        />
+        <label for="signup-password" class="auth-label">Password</label>
+        <input
+          type="password"
+          id="signup-password"
+          class="auth-input"
+          placeholder="At least 6 characters"
+          required
+          minlength="6"
+          autocomplete="new-password"
+        />
+        <label for="signup-confirm" class="auth-label">Confirm Password</label>
+        <input
+          type="password"
+          id="signup-confirm"
+          class="auth-input"
+          placeholder="Confirm your password"
+          required
+          minlength="6"
+          autocomplete="new-password"
+        />
+        <button type="submit" class="btn btn--primary auth-submit">
+          Sign Up
+        </button>
+      </form>
+      <p class="auth-footer">
+        Already have an account?
+        <a href="login.html" class="auth-link">Sign in</a>
+      </p>
+    </main>
+    <script type="module" src="/signup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix Clone - Home</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="navbar">
+        <a href="index.html" class="navbar__logo">NETFLIX</a>
+        <nav class="navbar__nav">
+          <div class="navbar__search-wrap">
+            <input
+              type="search"
+              id="search-input"
+              class="navbar__search"
+              placeholder="Search movies..."
+              aria-label="Search movies"
+              autocomplete="off"
+            />
+          </div>
+          <button type="button" id="logout-btn" class="btn btn--secondary">
+            Logout
+          </button>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" id="hero-section">
+          <!-- Hero content populated by JS -->
+        </section>
+
+        <section class="movie-rows" id="movie-rows">
+          <!-- Movie rows populated by JS -->
+        </section>
+
+        <section class="search-results" id="search-results" hidden>
+          <!-- Debounced search results -->
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
